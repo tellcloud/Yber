@@ -7,6 +7,7 @@ const resources = [
     { type: 'media', img: '<img src="../src/img/2049_10000future.jpg" width="200px" height="150px">', title: '2049未来10000天的可能-凯文·凯利', descs: ['通过五大核心概念和十大发展领域构建未来社会图景'], link: '../src/text/2049未来10000天的可能-凯文·凯利.pdf' },
     { type: 'media', img: '<img src="../src/img/project_hail_mary.png" width="200px" height="150px">', title: '挽救计划（英）', descs: ['地球文明以外的地外文明，个体与灵魂的救赎，科学与理性的救赎，跨域物种的爱与信任的重建等'], link: '../src/text/Project Mary Hail.pdf' },
     
+    { type: 'other', img: '🐟', title: '鱼缸', descs: ['一个简单的鱼缸模拟器'], link: './Fishtank.html' },
     { type: 'other', img: '🎯', title: '目标管理工具', descs: ['设置个人目标，记录进度，查看完成情况'], link: './TargetManange.html' },
     { type: 'other', img: '📖', title: 'TXT文本阅读器', descs: ['用印申请表伪装的TXT文本阅读器'], link: './TxTplayer.html' },
     { type: 'other', img: '<img src="../src/img/FundDetail.jpg" width="200px" height="150px">', title: '基金数据看板', descs: ['实时展示基金数据与图表'], link: './FundDetail.html' },
